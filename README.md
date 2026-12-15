@@ -6,6 +6,8 @@
 
 Inoffizielle Home-Assistant-Integration, die den wöchentlichen Kaufland-Prospekt für eine Filiale abruft.
 
+Die Prospekte sind unter [`filiale.kaufland.de/prospekte.html`](https://filiale.kaufland.de/prospekte.html) zu finden.
+
 Regionalcode und Filialnummer werden bei der Einrichtung manuell eingegeben. Die Integration sucht danach automatisch den passenden Prospekt zur aktuellen Kalenderwoche und lädt die Angebote.
 
 ## Funktionen
