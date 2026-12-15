@@ -1,17 +1,17 @@
 {
   "domain": "kaufland_angebote_regional",
   "name": "Kaufland-Angebote-Regional",
+  "categories": [
+    "productivity_information.shopping_groceries"
+  ],
   "codeowners": [
     "@LEM-HUB"
   ],
   "config_flow": true,
   "documentation": "https://github.com/LEM-HUB/Kaufland-Angebote-Regional",
+  "integration_type": "service",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/LEM-HUB/Kaufland-Angebote-Regional/issues",
   "requirements": [],
-  "version": "1.0.0",
-  "categories": [
-    "productivity_information.shopping_groceries"
-  ],
-  "integration_type": "service"
+  "version": "1.0.0"
 }
