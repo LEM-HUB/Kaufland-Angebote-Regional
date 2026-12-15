@@ -1,0 +1,39 @@
+{
+  "config": {
+    "flow_title": "Kaufland-Angebote-Regional",
+    "step": {
+      "user": {
+        "title": "Set up Kaufland store",
+        "description": "Enter the regional code and store number of your Kaufland store. Both appear in the leaflet URL, for example DE_de_KDZ1_1980_D51-P: regional code KDZ1, store number 1980.",
+        "data": {
+          "region_code": "Regional code (e.g. KDZ1)",
+          "store_number": "Store number (e.g. 1980)"
+        }
+      }
+    },
+    "error": {
+      "invalid_region": "The regional code is invalid. Example: KDZ1.",
+      "invalid_store": "The store number must contain 1 to 6 digits.",
+      "store_not_found": "This store number was not found at Kaufland.",
+      "region_mismatch": "The regional code does not match this store.",
+      "no_current_flyer": "No leaflet was found for the current calendar week.",
+      "cannot_connect": "Kaufland cannot be reached right now. Please try again later.",
+      "unknown": "Unknown error. Please check the logs."
+    },
+    "abort": {
+      "already_configured": "This store is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure Kaufland-Angebote-Regional",
+        "description": "Set the update interval and optional keywords for product filter sensors.",
+        "data": {
+          "update_interval": "Update interval in hours (1 to 24)",
+          "product_filters": "Product filters (keywords, e.g. Butter, Kaffee)"
+        }
+      }
+    }
+  }
+}

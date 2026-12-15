@@ -1,0 +1,85 @@
+{
+  "self": "v4/flyer?flyer_identifier=DE_de_KDZ1_1980_D51-P",
+  "version": 4,
+  "success": true,
+  "message": "Requested Flyer found.",
+  "flyer": {
+    "id": "flyer-1980-kw51",
+    "name": "Prospekt",
+    "title": "13.12.2026 - 19.12.2026",
+    "subcategory": "KDZ1",
+    "isActive": true,
+    "pdfUrl": "https://example.test/prospekt-1980-kw51.pdf",
+    "flyerUrlAbsolute": "https://leaflets.kaufland.com/de-DE/DE_de_KDZ1_1980_D51-P/ar/1980",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-19",
+    "offerStartDate": "2026-12-13",
+    "offerEndDate": "2026-12-19",
+    "status": "current",
+    "pages": [
+      {
+        "id": "page-1",
+        "number": 1,
+        "type": "STANDARD",
+        "pageType": "page",
+        "links": []
+      },
+      {
+        "id": "page-3",
+        "number": 3,
+        "type": "STANDARD",
+        "pageType": "page",
+        "links": [
+          {
+            "id": "product-key-dallmayr",
+            "displayType": "product",
+            "url": "https://leaflets.kaufland.com/pdp/detail.storeName=DE1980.articleId=02433639.advertisingWeek=50.html",
+            "title": "DALLMAYR Prodomo",
+            "productDetails": {
+              "productId": "02433639",
+              "title": "DALLMAYR Prodomo"
+            }
+          },
+          {
+            "id": "product-key-orang.en",
+            "displayType": "product",
+            "url": "https://leaflets.kaufland.com/pdp/detail.storeName=DE1980.articleId=00372912.advertisingWeek=50.html",
+            "title": "Span. Orangen",
+            "productDetails": {
+              "productId": "00372912",
+              "title": "Span. Orangen"
+            }
+          },
+          {
+            "id": "product-key-dallmayr",
+            "displayType": "product",
+            "url": "https://leaflets.kaufland.com/pdp/detail.storeName=DE1980.articleId=02433639.advertisingWeek=50.html",
+            "title": "DALLMAYR Prodomo doppelt",
+            "productDetails": {
+              "productId": "02433639",
+              "title": "DALLMAYR Prodomo doppelt"
+            }
+          },
+          {
+            "id": "info-link",
+            "displayType": "link",
+            "url": "https://example.test/info",
+            "title": "Weitere Informationen"
+          }
+        ]
+      }
+    ],
+    "products": {
+      "product-key-dallmayr": {
+        "productId": "02433639",
+        "title": " DALLMAYR Prodomo ",
+        "image": "https://example.test/images/dallmayr.jpg"
+      },
+      "product-key-orang.en": {
+        "productId": "00372912",
+        "title": "Span. Orangen",
+        "image": "https://example.test/images/orangen.jpg"
+      }
+    }
+  }
+}

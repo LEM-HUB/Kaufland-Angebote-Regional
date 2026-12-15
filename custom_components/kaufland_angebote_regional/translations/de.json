@@ -1,0 +1,39 @@
+{
+  "config": {
+    "flow_title": "Kaufland-Angebote-Regional",
+    "step": {
+      "user": {
+        "title": "Kaufland-Filiale einrichten",
+        "description": "Gib Regionalcode und Filialnummer deiner Kaufland-Filiale ein. Beide stehen in der Prospekt-URL, zum Beispiel DE_de_KDZ1_1980_D51-P: Regionalcode KDZ1, Filialnummer 1980.",
+        "data": {
+          "region_code": "Regionalcode (z. B. KDZ1)",
+          "store_number": "Filialnummer (z. B. 1980)"
+        }
+      }
+    },
+    "error": {
+      "invalid_region": "Der Regionalcode ist ungültig. Beispiel: KDZ1.",
+      "invalid_store": "Die Filialnummer muss aus 1 bis 6 Ziffern bestehen.",
+      "store_not_found": "Diese Filialnummer wurde bei Kaufland nicht gefunden.",
+      "region_mismatch": "Der Regionalcode passt nicht zu dieser Filiale.",
+      "no_current_flyer": "Für die aktuelle Kalenderwoche wurde kein Prospekt gefunden.",
+      "cannot_connect": "Kaufland ist gerade nicht erreichbar. Bitte später erneut versuchen.",
+      "unknown": "Unbekannter Fehler. Bitte die Logs prüfen."
+    },
+    "abort": {
+      "already_configured": "Diese Filiale ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kaufland-Angebote-Regional konfigurieren",
+        "description": "Lege das Aktualisierungsintervall fest und optional Stichwörter für Produktfilter an.",
+        "data": {
+          "update_interval": "Aktualisierungsintervall in Stunden (1 bis 24)",
+          "product_filters": "Produktfilter (Stichwörter, z. B. Butter, Kaffee)"
+        }
+      }
+    }
+  }
+}
