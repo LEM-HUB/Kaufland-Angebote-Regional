@@ -28,7 +28,7 @@ OFFERS_OVERVIEW_URL = "https://filiale.kaufland.de/angebote/uebersicht.html"
 
 ATTRIBUTION = "Daten von Kaufland (leaflets.kaufland.com / filiale.kaufland.de, inoffiziell)"
 
-# Sensor attributes (compatible with the ha-aldi / discounts-card shape)
+# Sensor attributes (offer fields for dashboards and cards)
 ATTR_DISCOUNTS = "discounts"
 ATTR_PRODUCT = "product"
 ATTR_PRICE = "price"

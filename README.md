@@ -4,7 +4,7 @@
 
 # Kaufland-Angebote-Regional für Home Assistant
 
-Inoffizielle Home-Assistant-Integration, die den wöchentlichen Kaufland-Prospekt für eine Filiale abruft. Die Integration ist an den Aufbau von [`FaserF/ha-aldi`](https://github.com/FaserF/ha-aldi) angelehnt.
+Inoffizielle Home-Assistant-Integration, die den wöchentlichen Kaufland-Prospekt für eine Filiale abruft.
 
 Regionalcode und Filialnummer werden bei der Einrichtung manuell eingegeben. Die Integration sucht danach automatisch den passenden Prospekt zur aktuellen Kalenderwoche und lädt die Angebote.
 
@@ -97,7 +97,7 @@ valid_until: "2026-12-19"
 page: 3
 ```
 
-Die Feldnamen `product`, `price`, `base_price`, `picture_link`, `category` und `valid_until` entsprechen dem Schema von `ha-aldi`, damit vorhandene Dashboards und Karten weiterverwendet werden können. Zusätzlich sind `title`, `old_price`, `regular_price`, `discount`, `discount_percent`, `description`, `unit`, `image`, `product_id`, `valid_from` und `page` enthalten.
+Die Feldnamen `product`, `price`, `base_price`, `picture_link`, `category` und `valid_until` können direkt in Dashboards und Karten verwendet werden. Zusätzlich sind `title`, `old_price`, `regular_price`, `discount`, `discount_percent`, `description`, `unit`, `image`, `product_id`, `valid_from` und `page` enthalten.
 
 ### Produktfilter
 
